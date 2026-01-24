@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TasteBuds Restaurant</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { background: #f8f8f8; color: #333; }
+    header {
+      background: url('https://images.unsplash.com/photo-1528605248644-14dd04022da1') center/cover no-repeat;
+      height: 70vh; color: white;
+      display: flex; align-items: center; justify-content: center;
+      text-align: center;
+    }
+    header h1 { font-size: 3rem; background: rgba(0,0,0,0.6); padding: 20px; }
+    nav {
+      background: #222; padding: 15px;
+      position: sticky; top: 0; z-index: 100;
+    }
+    nav ul { list-style: none; display: flex; justify-content: center; gap: 30px; }
+    nav a { color: white; text-decoration: none; font-weight: bold; }
+    nav a:hover { color: #f4b400; }
+
+    section { padding: 60px 10%; }
+    h2 { text-align: center; margin-bottom: 40px; color: #222; }
+
+    .menu { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .menu-item {
+      background: white; padding: 20px; border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .menu-item h3 { margin-bottom: 10px; }
+    .price { color: #f4b400; font-weight: bold; }
+
+    .reservation form {
+      max-width: 500px; margin: auto; background: white; padding: 30px;
+      border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .reservation input, .reservation button {
+      width: 100%; padding: 10px; margin-bottom: 15px;
+    }
+    .reservation button {
+      background: #f4b400; border: none; color: black; font-weight: bold;
+      cursor: pointer;
+    }
+
+    footer {
+      background: #222; color: white; text-align: center; padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to TasteBuds Restaurant</h1>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#reservation">Reservation</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu">
+      <div class="menu-item">
+        <h3>Margherita Pizza</h3>
+        <p>Classic cheese pizza with fresh basil</p>
+        <p class="price">₹299</p>
+      </div>
+      <div class="menu-item">
+        <h3>Paneer Butter Masala</h3>
+        <p>Rich creamy tomato gravy with paneer</p>
+        <p class="price">₹249</p>
+      </div>
+      <div class="menu-item">
+        <h3>Chicken Biryani</h3>
+        <p>Traditional spicy dum biryani</p>
+        <p class="price">₹349</p>
+      </div>
+      <div class="menu-item">
+        <h3>Fremch Fries</h3>
+        <p>Crispy golden potato fries</p>
+        <p class="price">₹129</p>
+        </div>
+        <div class="menu-item">
+        <h3>Veg Sandwich</h3>
+        <p>Fresh vegetables with toasted bread</p>
+        <p class="price">₹149</p>
+        </div>
+        <div class="menu-item">
+        <h3>Cheese Pasta</h3>
+        <p>Creamy pasta with melted cheese</p>
+        <p class="price">₹219</p>
+        </div>
+        <div class="menu-item">
+        <h3>Chocolate Brownie</h3>
+        <p>Warm brownie with chocolate flavour</p>
+        <p class="price">₹159</p>
+        </div>
+        <div class="menu-item">
+        <h3>Cold Coffee</h3>
+        <p>chilled coffee with milk & cream</p>
+        <p class="price">₹119</p>
+        </div>
+        <div class="menu-item">
+        <h3>Chicken 65</h3>
+        <p>Deep -fried spicy chicken starter</p>
+        <p class="price">₹249</p>
+        </div>
+    </div>
+  </section>
+
+  <section id="reservation" class="reservation">
+    <h2>Book a Table</h2>
+    <form onsubmit="bookTable(event)">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="date" id="date" required />
+      <input type="time" id="time" required />
+      <input type="number" id="people" placeholder="Number of People" required />
+      <button type="submit">Reserve</button>
+    </form>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p style="text-align:center;">📍 Hyderabad, India<br/>📞 +91 98765 43210<br/>✉️ tastebuds@email.com</p>
+  </section>
+
+  <footer>
+    <p>© 2026 TasteBuds Restaurant. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    function bookTable(e) {
+      e.preventDefault();
+      alert('Your table has been booked successfully!');
+    }
+  </script>
+
+</body>
+</html>
